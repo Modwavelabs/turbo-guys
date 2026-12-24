@@ -1,0 +1,11 @@
+{
+  "displayname": "Turbo Guys",
+  "what": "Turn the FM-1 into a pocket garage: 23 engine profiles, cold starts, revving, automatic and manual driving, exhaust crackles, turbo upgrades, simulated dyno and records. Fully offline.",
+  "author": "Modwave Labs",
+  "kinds": [
+    "other"
+  ],
+  "image": "docs/img/screen.png",
+  "color": "#D95839",
+  "sounds": "own: original generated exhaust effects, edited for the FM-1; synthesized engine audio"
+}

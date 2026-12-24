@@ -2,30 +2,47 @@
 
 **Your FM-1 just grew an engine.**
 
-Turbo Guys is an experimental custom firmware from Modwave Labs that transforms the M-VAVE FM-1 into an interactive automotive engine simulator.
+By **Modwave Labs** — a free, offline automotive sound and driving simulator for the M-VAVE FM-1.
 
-## What’s in the garage
+![Turbo Guys on the FM-1](docs/img/screen.png)
 
-- A diverse lineup of engine profiles, from V8 muscle to exotic supercars and motorcycles.
-- Interactive throttle, braking, RPM and speed displays.
-- Automatic and manual driving modes with gear shifting.
-- Exhaust burbles, pops and bangs, turbo effects and animated engine visuals.
-- Garage, settings, battery monitoring and runtime statistics.
+## What's in the garage
 
-## Availability
+- 23 vehicle profiles, including muscle cars, exotics, compact cars, motorcycles, a race car and EV.
+- Interactive throttle, three braking levels, cold starts and animated engines.
+- RPM, gear and speed gauges; free rev, automatic and manual modes, paddle shifting.
+- Custom exhaust, burbles, crackles and bangs, turbo upgrades and listening environments.
+- Garage, simulated dyno, acceleration records, battery estimates and usage tracking.
 
-Version 1.0 is being prepared for release. A tested `.fwsc` download and installation instructions will be added before launch.
+## Download and install
 
-## Compatibility and safety
+The first release will be **Turbo Guys 1.0**. Get the tested RC4 **.fwsc** from [Releases](../../releases) once the release is published. Flash using [M-Flasher](https://github.com/jvitkauskas/m-flasher) with USB and a charged FM-1. Keep a known-working recovery firmware. Do not unplug while flashing. The app supports the original and newer flash-chip IDs, but real-device testing has been performed on the newer-chip model. Other hardware and switching routes require independent verification.
 
-Designed for the M-VAVE FM-1. Verify the supported hardware revision before flashing. Use the compatible flashing utility and keep a known-good firmware backup. Custom firmware is unofficial; install at your own discretion.
+## Quick controls
+
+| Control | Action |
+|---|---|
+| Three leftmost keys | Hard, medium and gentle braking |
+| Remaining keys | Increasing throttle |
+| PRESET | Change vehicle |
+| PLAY / REC | Ignition / cold restart |
+| ENV | Free rev, automatic or manual |
+| OCT+ / OCT- | Paddle shifts |
+| FX / LFO | Exhaust / pop pattern |
+| ALGO or K1 | Pop strength |
+| ARP or K4 | Turbo |
+| K2 / K3 | Environment / driving mode |
+| HOME / GLO | Main menu / controls guide |
+| SAVE | Store settings and records |
+
+The acceleration, dyno, horsepower and battery values are estimates or simulations, not real measurements. Sounds are synthesized approximations with edited original generated exhaust effects, not authentic manufacturer recordings. No network services.
+
+## Source & licensing
+
+The complete corresponding source archive will be attached to the release, including the upstream notices and build instructions. The project source is licensed under [Mozilla Public License 2.0](LICENSE). Built on [fm1-base](https://github.com/charlesvestal/fm1-base) and [Felucca BSP](https://github.com/kurogedelic/felucca-bsp); see the included source archive for the original notices, fonts and third-party licenses. Those components retain their original licenses. Generated artwork and exhaust effects were made for this project. Vehicle and product names are descriptive; no affiliation or endorsement is implied.
 
 ## Feedback
 
-After release, use GitHub Issues for bug reports, suggestions and feature requests. Include the firmware version and device revision when possible.
-
----
+Please use GitHub Issues for bugs and ideas. Include your firmware version, flash-chip ID and steps to reproduce.
 
 **Modwave Labs** · Custom FM firmware, built for the fun of experimenting.
-
-Unofficial project; not affiliated with M-VAVE or vehicle manufacturers.
