@@ -7,5 +7,6 @@
   ],
   "image": "docs/img/screen.png",
   "color": "#D95839",
-  "sounds": "own: original generated exhaust effects, edited for the FM-1; synthesized engine audio"
+  "sounds": "own: original generated exhaust effects, edited for the FM-1; synthesized engine audio",
+  "verify": "hub-0836c853"
 }
