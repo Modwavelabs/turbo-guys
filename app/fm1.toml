@@ -1,0 +1,15 @@
+name = "TURBO-GUYS"
+id_prefix = "FM-1_986"
+usb_manufacturer = "TURBO GUYS"
+usb_product = "TURBO-GUYS FM-1"
+wifi = false
+usb_audio_in = false
+usb_audio_out = false
+tagline = "Twenty-three engines. One pocket garage."
+author = "TURBO GUYS experiment"
+description = "Offline vehicle sound and driving simulator with original automotive art, a dyno and garage."
+licence = "MPL-2.0"
+tags = ["utility", "experimental"]
+credits = "Built on fm1-base and felucca-bsp. Independent fan-made simulation, not manufacturer-affiliated."
+
+screenshot = "docs/img/screen.png"

@@ -16,7 +16,7 @@ By **Modwave Labs** — a free, offline automotive sound and driving simulator f
 
 ## Download and install
 
-The first release will be **Turbo Guys 1.0**. Get the tested RC4 **.fwsc** from [Releases](../../releases) once the release is published. Flash using [M-Flasher](https://github.com/jvitkauskas/m-flasher) with USB and a charged FM-1. Keep a known-working recovery firmware. Do not unplug while flashing. The app supports the original and newer flash-chip IDs, but real-device testing has been performed on the newer-chip model. Other hardware and switching routes require independent verification.
+**Turbo Guys 1.0** is available now. Get the **.fwsc** from [Releases](../../releases). Flash using [M-Flasher](https://github.com/jvitkauskas/m-flasher) with USB and a charged FM-1. Keep a known-working recovery firmware. Do not unplug while flashing. The app supports the original and newer flash-chip IDs, but real-device testing has been performed on the newer-chip model. Other hardware and switching routes require independent verification.
 
 ## Quick controls
 
@@ -39,7 +39,7 @@ The acceleration, dyno, horsepower and battery values are estimates or simulatio
 
 ## Source & licensing
 
-The complete corresponding source archive will be attached to the release, including the upstream notices and build instructions. The project source is licensed under [Mozilla Public License 2.0](LICENSE). Built on [fm1-base](https://github.com/charlesvestal/fm1-base) and [Felucca BSP](https://github.com/kurogedelic/felucca-bsp); see the included source archive for the original notices, fonts and third-party licenses. Those components retain their original licenses. Generated artwork and exhaust effects were made for this project. Vehicle and product names are descriptive; no affiliation or endorsement is implied.
+The released application source is available in [app/](app/), with supporting scripts in [tools/](tools/). The [complete corresponding source archive](https://github.com/Modwavelabs/turbo-guys/releases/download/v1.0.0/TURBO-GUYS-1.0-source.zip) includes generated assets, upstream code, notices and build instructions; use that archive for a complete build. The project source is licensed under [Mozilla Public License 2.0](LICENSE). Built on [fm1-base](https://github.com/charlesvestal/fm1-base) and [Felucca BSP](https://github.com/kurogedelic/felucca-bsp); see the included source archive for the original notices, fonts and third-party licenses. Those components retain their original licenses. Generated artwork and exhaust effects were made for this project. Vehicle and product names are descriptive; no affiliation or endorsement is implied.
 
 ## Feedback
 

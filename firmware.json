@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "turbo-guys",
+  "name": "TURBO GUYS",
+  "author": "TURBO GUYS experiment",
+  "license": "MPL-2.0",
+  "tagline": "Twenty-three engines. One pocket garage.",
+  "description": "Offline vehicle sound and driving simulator with original automotive art, a dyno and garage.",
+  "tags": ["utility", "experimental"],
+  "screenshot": "docs/img/screen.png",
+  "hardware": {
+    "models": ["FM-1"],
+    "flash": ["856014", "B36014"],
+    "features": ["screen-reader"]
+  },
+  "credits": "Built on fm1-base and felucca-bsp. Independent fan-made simulation, not manufacturer-affiliated."
+}
