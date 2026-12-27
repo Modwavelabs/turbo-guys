@@ -41,8 +41,12 @@ The acceleration, dyno, horsepower and battery values are estimates or simulatio
 
 The released application source is available in [app/](app/), with supporting scripts in [tools/](tools/). The [complete corresponding source archive](https://github.com/Modwavelabs/turbo-guys/releases/download/v1.0.0/TURBO-GUYS-1.0-source.zip) includes generated assets, upstream code, notices and build instructions; use that archive for a complete build. The project source is licensed under [Mozilla Public License 2.0](LICENSE). Built on [fm1-base](https://github.com/charlesvestal/fm1-base) and [Felucca BSP](https://github.com/kurogedelic/felucca-bsp); see the included source archive for the original notices, fonts and third-party licenses. Those components retain their original licenses. Generated artwork and exhaust effects were made for this project. Vehicle and product names are descriptive; no affiliation or endorsement is implied.
 
+## Community Garage
+
+**What should we add next?** [Request a car or engine and vote on community suggestions](../../issues/1). Give existing requests a 👍 instead of posting duplicates. Popular suggestions will help guide future releases.
+
 ## Feedback
 
-Please use GitHub Issues for bugs and ideas. Include your firmware version, flash-chip ID and steps to reproduce.
+Please use GitHub Issues for bugs and other ideas. Include your firmware version, flash-chip ID and steps to reproduce for bug reports.
 
 **Modwave Labs** · Custom FM firmware, built for the fun of experimenting.
